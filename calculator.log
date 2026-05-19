@@ -1,0 +1,24 @@
+2026-05-17 15:35:39,396 - INFO - Program Started
+2026-05-17 15:35:42,013 - INFO - Operation Selected: addition
+2026-05-17 15:35:44,587 - INFO - 100 + 67 = 167
+2026-05-17 15:35:44,587 - INFO - memory updated to 167
+2026-05-17 15:35:49,511 - INFO - Operation Selected: division
+2026-05-17 15:35:52,510 - INFO - 67 / 76 = 0.881578947368421
+2026-05-17 15:35:52,510 - INFO - memory updated to 0.881578947368421
+2026-05-17 15:35:57,378 - INFO - Memory viewed
+2026-05-17 15:36:01,113 - INFO - Operation Selected: division
+2026-05-17 15:36:03,816 - ERROR - Division by zero
+2026-05-17 15:36:05,895 - INFO - Program exited
+2026-05-17 15:36:05,895 - INFO - ---------------------------------
+2026-05-17 15:36:15,449 - INFO - Program Started
+2026-05-17 15:36:18,600 - INFO - Operation Selected: subtraction
+2026-05-17 15:36:21,823 - INFO - 100 - 33 = 67
+2026-05-17 15:36:21,824 - INFO - memory updated to 67
+2026-05-17 15:36:25,400 - INFO - Operation Selected: addition
+2026-05-17 15:36:31,135 - INFO - 37 + 30 = 67
+2026-05-17 15:36:31,136 - INFO - memory updated to 67
+2026-05-17 15:36:36,224 - INFO - Memory viewed
+2026-05-17 15:36:38,791 - INFO - memory cleared
+2026-05-17 15:36:41,759 - INFO - Calculation History Viewed
+2026-05-17 15:36:44,738 - INFO - Program exited
+2026-05-17 15:36:44,738 - INFO - ---------------------------------
