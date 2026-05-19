@@ -112,6 +112,13 @@ def calculation_history():
         for i in storage:
             print(i)
         logging.info("Calculation History Viewed")
+
+def exponent():
+    a = int(input("Enter base: "))
+    b = int(input("Enter exponent: "))
+    result = a**b
+    print(f"{a} ^ {b} = {result}")
+    logging.info('f"{a} ^ {b} = {result}"')
 def main():
     global memory
     time.sleep(1)
